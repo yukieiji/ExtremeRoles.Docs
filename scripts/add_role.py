@@ -18,6 +18,7 @@ ROLE_TYPE_MAP: dict[str, str] = {
     "Crewmate": "クルー",
     "Impostor": "インポスター",
     "Neutral": "ニュートラル",
+    "Liberal": "リベラル",
     "Combination": "コンビネーション役職",
     "GhostCrew": "ゴーストクルー",
     "GhostImpostor": "ゴーストインポスター",
